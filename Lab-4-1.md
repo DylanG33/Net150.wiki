@@ -1,0 +1,3 @@
+A few things I learned from this lab;
+* The purpose of ARP is to resolve addresses by finding the MAC address that corresponds to an IP address. Even though a sending system may know the IP address it wants to ultimately send data to, it may not know the MAC address.
+* Why is it important to understand network protocols?- Essentially, it allows connected devices to communicate with each other, regardless of any differences in their internal processes, structure, or design. Network protocols are the reason you can easily communicate with people all over the world, and thus play a critical role in modern digital communications.
