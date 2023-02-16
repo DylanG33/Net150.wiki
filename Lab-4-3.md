@@ -1,0 +1,8 @@
+Things I learned:
+Document the use of “Simulation Mode”
+* Simulation Mode can be used to visualize the data being transferred between devices and analyze the individual packets sent over the network. In this lab, I first used simulation mode to figure out where the network was dropping the ping packet. With simulation mode, I was able to see that the ping successfully arrived at the router but was dropped there and never sent to the server. This allowed me to check the router configuration and fix the error, which was the lack of static routes. Next, I used simulation mode to view packets being transferred over the network. I filtered for HTTP packets and searched for the server's IP address via the laptop's web browser. I was able to open and view a captured HTTP packet and examine the source and destination MACs and IP addresses.
+
+useful Packet Tracer Tips:
+* Simulation Mode is a useful tool for discovering where in the network a packet is being dropped. This tells you which device has the problem that needs to be fixed.
+* The Fast Forward Time button, found in the bottom left above the devices, is useful for quickly establishing connections between devices. This can save some time as you don’t have to wait for the connection to be established.
+* When using a router to connect networks, pay attention to which interfaces are used for each device. When setting up the IP configuration on the router, you will need to use the interface connected to the device with the correct default gateway.
