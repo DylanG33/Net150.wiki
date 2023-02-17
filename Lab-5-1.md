@@ -1,0 +1,4 @@
+Things I learned:
+* When a sniffer is connected to a hub, all network traffic is broadcasted to all connected devices. This means that the sniffer will receive the traffic intended for it and all other traffic on the network. As a result, the sniffer will see all packets on the network, regardless of their intended destination. This is in contrast to when a sniffer is connected to a switch, where the switch only forwards packets to the intended recipient, making it more difficult for the sniffer to capture all network traffic.
+* The default gateway is a network device that serves as an entry and exit point for network traffic between the local network and other networks, such as the internet. Its main role is to route traffic that is intended for destinations outside of the local network to the appropriate destination network, enabling devices on the local network to communicate with devices on remote networks.
+
